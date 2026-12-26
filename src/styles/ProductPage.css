@@ -1,0 +1,706 @@
+.ppPage {
+  width: 100%;
+  min-height: 70vh;
+  padding: 35px 3% 80px;
+  background: #faf7ef;
+}
+
+.ppInner {
+  max-width: 1800px;
+  margin: 0 auto;
+}
+
+
+.ppTop {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 18px;
+}
+
+.ppTitle {
+  position: relative;
+  font-size: 52px;
+  font-weight: 700;
+  color: #111;
+  padding-bottom: 12px;
+}
+
+.ppTitle::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 94px;
+  height: 3px;
+  border-radius: 3px;
+  background: #b8860b;
+}
+
+.ppControls {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+
+.ppGender {
+  display: inline-flex;
+  height: 52px;
+  padding: 5px;
+  border-radius: 30px;
+  background: #b8780b;
+}
+
+.ppGender button {
+  min-width: 100px;
+  padding: 0 26px;
+  border: none;
+  border-radius: 26px;
+  background: transparent;
+  color: #fff;
+  font-size: 16px;
+  font-weight: 700;
+  letter-spacing: 0.3px;
+  cursor: pointer;
+  transition: background 0.25s ease;
+}
+
+.ppGender button:hover {
+  background: rgba(0, 0, 0, 0.12);
+}
+
+.ppGender button.active {
+  background: #8f4f08;
+}
+
+
+.ppSelect {
+  position: relative;
+  display: inline-block;
+}
+
+.ppSelect select {
+  appearance: none;
+  -webkit-appearance: none;
+  height: 50px;
+  padding: 0 46px 0 20px;
+  border: none;
+  border-radius: 30px;
+  background: #b8780b;
+  color: #fff;
+  font-size: 17px;
+  font-family: inherit;
+  cursor: pointer;
+  outline: none;
+}
+
+.ppSelect select option {
+  background: #b8780b;
+  color: #fff;
+}
+
+.ppSelect i {
+  position: absolute;
+  right: 18px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #fff;
+  font-size: 13px;
+  pointer-events: none;
+}
+
+
+.ppSortRow {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin: 28px 0 26px;
+  padding-left: 2px;
+}
+
+.ppSortRow label {
+  font-size: 16px;
+  color: #222;
+}
+
+.ppSortSelect select {
+  height: 44px;
+  font-size: 16px;
+}
+
+.ppCount {
+  margin-left: 10px;
+  font-size: 14px;
+  color: #888;
+}
+
+
+.ppChips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 22px;
+}
+
+.ppChip {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 8px 6px 14px;
+  border: 1px solid #c99a20;
+  border-radius: 20px;
+  background: #fff8e1;
+  color: #8b5e00;
+  font-size: 14px;
+}
+
+.ppChip button {
+  display: flex;
+  align-items: center;
+  border: none;
+  background: none;
+  color: #8b5e00;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+
+.ppGrid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 28px;
+}
+
+.ppCard {
+  background: #fff;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.07);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.ppCard:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.12);
+}
+
+.ppImgWrap {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 5 / 4;
+  background: #f1e8d2;
+  overflow: hidden;
+}
+
+.ppImgWrap a {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.ppImgWrap img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.5s ease;
+}
+
+.ppCard:hover .ppImgWrap img {
+  transform: scale(1.05);
+}
+
+
+.ppHeart {
+  position: absolute;
+  top: 14px;
+  right: 14px;
+  width: 38px;
+  height: 38px;
+  border: none;
+  border-radius: 50%;
+  background: #fff;
+  color: #9a9a9a;
+  font-size: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  box-shadow: 0 1px 6px rgba(0, 0, 0, 0.18);
+  transition: transform 0.25s ease, color 0.25s ease;
+}
+
+.ppHeart:hover {
+  transform: scale(1.12);
+}
+
+.ppHeart.liked {
+  color: #c99a20;
+}
+
+
+.ppBody {
+  padding: 16px 16px 18px;
+}
+
+.ppRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.ppName {
+  font-size: 17px;
+  font-weight: 600;
+  color: #111;
+  text-decoration: none;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.ppName:hover {
+  color: #8b6b14;
+}
+
+.ppStock {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  flex-shrink: 0;
+  padding: 3px 10px;
+  border: 1px solid #e53935;
+  border-radius: 20px;
+  background: #fff0f0;
+  color: #e53935;
+  font-size: 13px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.ppDot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #f06a72;
+}
+
+.ppPriceRow {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+  margin-top: 14px;
+}
+
+.ppPrice {
+  font-size: 20px;
+  font-weight: 700;
+  color: #d4a017;
+}
+
+.ppOld {
+  font-size: 13px;
+  color: #d4a017;
+  text-decoration: line-through;
+}
+
+.ppMeta {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 8px;
+  font-size: 14px;
+}
+
+.ppStars {
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+  color: #af6707;
+  font-size: 13px;
+}
+
+.ppStars span {
+  margin-left: 4px;
+}
+
+.ppDivider {
+  width: 1px;
+  height: 16px;
+  background: #bbb;
+}
+
+.ppOff {
+  color: #222;
+}
+
+.ppAddBtn {
+  width: 100%;
+  height: 46px;
+  margin-top: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  border: none;
+  border-radius: 30px;
+  background: linear-gradient(to right, #c99a20, #a9680a);
+  color: #fff;
+  font-size: 16px;
+  font-weight: 500;
+  letter-spacing: 0.3px;
+  cursor: pointer;
+  transition: transform 0.25s ease, opacity 0.25s ease;
+}
+
+.ppAddBtn:not(:disabled):hover {
+  transform: translateY(-2px);
+}
+
+.ppAddBtn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+
+.ppEmpty {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 10px;
+  padding: 70px 20px;
+}
+
+.ppEmpty i {
+  font-size: 52px;
+  color: #d4d4d4;
+  line-height: 1;
+}
+
+.ppEmpty h3 {
+  margin-top: 8px;
+  font-size: 24px;
+  color: #222;
+}
+
+.ppEmpty p {
+  font-size: 16px;
+  color: #888;
+}
+
+.ppClearBtn {
+  margin-top: 14px;
+  padding: 12px 32px;
+  border: none;
+  border-radius: 30px;
+  background: linear-gradient(to right, #c99a20, #a9680a);
+  color: #fff;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+
+.ppToast {
+  position: fixed;
+  left: 50%;
+  bottom: 30px;
+  transform: translate(-50%, 20px);
+  padding: 12px 26px;
+  border-radius: 30px;
+  background: #111;
+  color: #fff;
+  font-size: 14px;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.3s ease, transform 0.3s ease;
+  z-index: 2000;
+}
+
+.ppToast.show {
+  opacity: 1;
+  transform: translate(-50%, 0);
+}
+
+
+
+@media (max-width: 1300px) {
+  .ppGrid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 22px;
+  }
+
+  .ppTitle {
+    font-size: 46px;
+  }
+}
+
+@media (max-width: 1024px) {
+  .ppPage {
+    padding: 28px 25px 60px;
+  }
+
+  .ppGrid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 16px;
+  }
+
+  .ppTitle {
+    font-size: 40px;
+  }
+
+  .ppBody {
+    padding: 12px;
+  }
+
+  .ppName {
+    font-size: 15px;
+  }
+
+  .ppStock {
+    font-size: 11px;
+    padding: 3px 7px;
+  }
+
+  .ppPrice {
+    font-size: 18px;
+  }
+
+  .ppAddBtn {
+    height: 42px;
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 768px) {
+  .ppPage {
+    padding: 25px 18px 50px;
+  }
+
+  .ppTop {
+    flex-direction: column;
+    gap: 18px;
+  }
+
+  .ppTitle {
+    font-size: 36px;
+  }
+
+  .ppControls {
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+
+  .ppGender {
+    height: 46px;
+  }
+
+  .ppGender button {
+    min-width: 85px;
+    padding: 0 16px;
+    font-size: 14px;
+  }
+
+  .ppSelect select {
+    height: 46px;
+    font-size: 14px;
+  }
+
+  .ppSortRow {
+    margin: 22px 0;
+    gap: 9px;
+  }
+
+  .ppGrid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 15px;
+  }
+
+  .ppImgWrap {
+    aspect-ratio: 1 / 1;
+  }
+
+  .ppBody {
+    padding: 12px 10px;
+  }
+
+  .ppRow {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 7px;
+  }
+
+  .ppName {
+    width: 100%;
+    font-size: 14px;
+  }
+
+  .ppStock {
+    font-size: 10px;
+  }
+
+  .ppPriceRow {
+    gap: 7px;
+    margin-top: 10px;
+  }
+
+  .ppPrice {
+    font-size: 17px;
+  }
+
+  .ppOld {
+    font-size: 12px;
+  }
+
+  .ppMeta {
+    flex-wrap: wrap;
+    gap: 6px;
+    font-size: 12px;
+  }
+
+  .ppAddBtn {
+    height: 40px;
+    margin-top: 12px;
+    font-size: 13px;
+  }
+
+  .ppHeart {
+    width: 32px;
+    height: 32px;
+    top: 9px;
+    right: 9px;
+  }
+}
+
+@media (max-width: 480px) {
+  .ppPage {
+    padding: 20px 12px 40px;
+  }
+
+  .ppTitle {
+    font-size: 30px;
+  }
+
+  .ppTitle::after {
+    width: 70px;
+  }
+
+  .ppControls {
+    gap: 8px;
+  }
+
+  .ppGender {
+    height: 42px;
+  }
+
+  .ppGender button {
+    min-width: 70px;
+    padding: 0 12px;
+    font-size: 12px;
+  }
+
+  .ppSelect select {
+    height: 42px;
+    padding: 0 35px 0 13px;
+    font-size: 12px;
+  }
+
+  .ppSelect i {
+    right: 12px;
+  }
+
+  .ppSortRow {
+    gap: 7px;
+    margin: 18px 0;
+  }
+
+  .ppSortRow label {
+    font-size: 13px;
+  }
+
+  .ppSortSelect select {
+    height: 38px;
+    font-size: 12px;
+  }
+
+  .ppCount {
+    font-size: 11px;
+    margin-left: 0;
+  }
+
+  .ppGrid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+  }
+
+  .ppBody {
+    padding: 9px 8px;
+  }
+
+  .ppName {
+    font-size: 13px;
+  }
+
+  .ppPrice {
+    font-size: 15px;
+  }
+
+  .ppOld {
+    font-size: 10px;
+  }
+
+  .ppMeta {
+    font-size: 10px;
+    gap: 5px;
+  }
+
+  .ppStars {
+    font-size: 11px;
+  }
+
+  .ppAddBtn {
+    height: 36px;
+    font-size: 11px;
+    gap: 5px;
+    margin-top: 10px;
+  }
+
+  .ppHeart {
+    width: 29px;
+    height: 29px;
+    font-size: 13px;
+  }
+
+  .ppChip {
+    font-size: 12px;
+  }
+}
+
+@media (max-width: 350px) {
+  .ppGrid {
+    gap: 8px;
+  }
+
+  .ppBody {
+    padding: 7px;
+  }
+
+  .ppName {
+    font-size: 12px;
+  }
+
+  .ppPrice {
+    font-size: 13px;
+  }
+
+  .ppAddBtn {
+    font-size: 10px;
+  }
+}

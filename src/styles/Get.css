@@ -1,0 +1,123 @@
+
+.getFranchise {
+  width: 100%;
+  padding: 30px 40px 65px;
+  background: #faf7ef;
+  box-sizing: border-box;
+}
+
+.getBanner {
+  width: 100%;
+  max-width: 1200px;
+  height: 320px;
+  margin: 0 auto;
+  position: relative;
+  overflow: hidden;
+  border-radius: 15px;
+}
+
+.getImage {
+  width: 100%;
+  height: 100%;
+  object-fit:fill;
+  display: block;
+}
+
+.getOverlay {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: flex-end;
+  justify-content: flex-start;
+  padding: 30px 8%;
+  box-sizing: border-box;
+}
+
+.getBtn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #e5b000, #c58b00);
+  color: white;
+  text-decoration: none;
+  padding: 15px 32px;
+  border-radius: 10px;
+  font-size: 17px;
+  font-weight: 700;
+  white-space: nowrap;
+  transition: all 0.3s ease;
+}
+
+.getBtn:hover {
+  background: #a87500;
+  color: white;
+  transform: translateY(-3px);
+}
+
+@media (max-width: 1024px) {
+  .getFranchise {
+    padding: 25px 30px 50px;
+  }
+
+  .getBanner {
+    height: 280px;
+  }
+
+  .getBtn {
+    padding: 13px 28px;
+    font-size: 16px;
+  }
+}
+
+@media (max-width: 768px) {
+  .getFranchise {
+    padding: 20px;
+  }
+
+  .getBanner {
+    height: 230px;
+    border-radius: 12px;
+  }
+
+  .getOverlay {
+    padding: 20px 6%;
+  }
+
+  .getBtn {
+    padding: 12px 24px;
+    font-size: 14px;
+    border-radius: 8px;
+  }
+}
+
+@media (max-width: 480px) {
+  .getFranchise {
+    padding: 15px;
+  }
+
+  .getBanner {
+    height: 170px;
+    border-radius: 8px;
+  }
+
+  .getOverlay {
+    padding: 12px 5%;
+  }
+
+  .getBtn {
+    padding: 9px 17px;
+    font-size: 12px;
+    border-radius: 6px;
+  }
+}
+
+@media (max-width: 360px) {
+  .getBanner {
+    height: 145px;
+  }
+
+  .getBtn {
+    padding: 7px 13px;
+    font-size: 10px;
+  }
+}

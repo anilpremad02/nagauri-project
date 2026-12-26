@@ -1,0 +1,419 @@
+[
+      {
+        "id":1,
+        "name": "Aad 39",
+        "category": "AAD",
+        "rating": 0,
+        "reviews": 0,
+        "oldprice": 5000,
+        "price": 3000,
+        "discount": 40,
+        "SKU": "PRD-6172",
+        "item-Remaining ": 3,
+        "Type": "all",
+        "description":"",
+        "specificaions":"",
+        "image":[
+            "./aad39.webp",
+            "./aad39.1.webp",
+            "./aad39.2.webp",
+            "./aad39.3.webp"
+        ]
+
+
+    },
+     
+      {
+        "id":2,
+        "name": "Coper Har 7",
+        "category": "Aesthetic Jewellery",
+        "rating": 0,
+        "reviews": 0,
+        "oldprice": 5000,
+        "price": 2300,
+        "discount": 54,
+        "SKU": "PRD-9593",
+        "item-Remaining ": 1,
+        "Type": "all",
+        "description":"",
+        "specificaions":"",
+        "image":[
+            "./coperhar7.webp",
+            "./coperhar7.1.webp",
+            "./coperhar7.2.webp",
+            "./coperhar7.3.webp"
+        ]
+
+
+    },
+    {
+        "id":3,
+        "name": "Bajuband 23",
+        "category": "Bajuband",
+        "rating": 0,
+        "reviews": 0,
+        "oldprice": 4000,
+        "price": 2000,
+        "discount": 50,
+        "SKU": "PRD-8719",
+        "item-Remaining ": 3,
+        "Type": "all",
+        "description":"",
+        "specificaions":"",
+        "image":[
+            "./bajuband7.webp",
+            "./bajuband7.1.webp",
+            "./bajuband7.2.webp",
+            "./bajuband7.3.webp"
+        ]
+
+
+    },
+     {
+        "id":4,
+        "name": "Aad 37",
+        "category": "AAD",
+        "rating": 0,
+        "reviews": 0,
+        "oldprice": 7000,
+        "price": 3500,
+        "discount": 50,
+        "SKU": "PRD-4966",
+        "item-Remaining ": 3,
+        "Type": "all",
+        "description":"",
+        "specificaions":"",
+        "image":[
+            "./aad37.webp",
+            "./aad37.1.webp",
+            "./aad37.2.webp",
+            "./ring37.3.webp"
+        ]
+
+
+    },
+    {
+        "id":5,
+        "name": "Mini Aad 6 1.1",
+        "category": "MINI AAD",
+        "rating": 0,
+        "reviews": 0,
+        "oldprice": 1599,
+        "price": 800,
+        "discount": 50,
+        "SKU": "PRD-3974",
+        "item-Remaining ": 3,
+        "Type": "all",
+        "description":"",
+        "specificaions":"",
+        "image":[
+            "./miniaad.webp",
+            "./miniaad1.webp",
+            "./miniaad2.webp",
+            "./miniaad3.webp"
+        ]
+
+
+    },
+    {
+        "id":6,
+        "name": "Sohan Kanthi 33",
+        "category": "Sohan Kanthi",
+        "rating": 0,
+        "reviews": 0,
+        "oldprice": 2999,
+        "price": 1500,
+        "discount": 50,
+        "SKU": "PRD-9701",
+        "item-Remaining ": 3,
+        "Type": "all",
+        "description":"",
+        "specificaions":"",
+        "image":[
+            "./sohankanthi.webp",
+            "./sohankanthi1.webp",
+            "./sohankanthi2.webp",
+            "./sohankanthi.webp"
+        ]
+
+
+    },
+    {
+        "id":7,
+        "name": "Aad 41",
+        "category": "AAD",
+        "rating": 0,
+        "reviews": 0,
+        "oldprice": 5000,
+        "price": 3000,
+        "discount": 40,
+        "SKU": "PRD-6172",
+        "item-Remaining ": 3,
+        "Type": "all",
+        "description":"",
+        "specificaions":"",
+        "image":[
+            "./aad39.1.webp",
+            "./aad39.webp",
+            "./aad39.2.webp",
+            "./aad39.3.webp"
+        ]
+
+
+    },
+    {
+        "id":8,
+        "name": "Aad 44",
+        "category": "AAD",
+        "rating": 0,
+        "reviews": 0,
+        "oldprice": 5000,
+        "price": 3000,
+        "discount": 40,
+        "SKU": "PRD-6172",
+        "item-Remaining ": 3,
+        "Type": "all",
+        "description":"",
+        "specificaions":"",
+        "image":[
+            "./aad39.2.webp",
+            "./aad39.webp",
+            "./aad39.1.webp",
+            "./aad39.3.webp"
+        ]
+
+
+    },
+    {
+        "id":9,
+        "name": "Bajuband 12",
+        "category": "Bajuband",
+        "rating": 0,
+        "reviews": 0,
+        "oldprice": 4000,
+        "price": 2000,
+        "discount": 50,
+        "SKU": "PRD-8719",
+        "item-Remaining ": 3,
+        "Type": "all",
+        "description":"",
+        "specificaions":"",
+        "image":[
+            "./bajuband7.1.webp",
+            "./bajuband7.webp",
+            "./bajuband7.2.webp",
+            "./bajuband7.3.webp"
+        ]
+
+
+    },
+    {
+        "id":10,
+        "name": "Aad 56",
+        "category": "AAD",
+        "rating": 0,
+        "reviews": 0,
+        "oldprice": 5000,
+        "price": 3000,
+        "discount": 40,
+        "SKU": "PRD-6172",
+        "item-Remaining ": 3,
+        "Type": "all",
+        "description":"",
+        "specificaions":"",
+        "image":[
+            "./aad39.3.webp",
+            "./aad39.webp",
+            "./aad39.1.webp",
+            "./aad39.2.webp"
+        ]
+
+
+    },
+    {
+        "id":11,
+        "name": "Sohan Kanthi 11",
+        "category": "Sohan Kanthi",
+        "rating": 0,
+        "reviews": 0,
+        "oldprice": 2999,
+        "price": 1500,
+        "discount": 50,
+        "SKU": "PRD-9701",
+        "item-Remaining ": 3,
+        "Type": "all",
+        "description":"",
+        "specificaions":"",
+        "image":[
+            "./sohankanthi1.webp",
+            "./sohankanthi.webp",
+            "./sohankanthi2.webp",
+            "./sohankanthi.webp"
+        ]
+
+
+    },
+    {
+        "id":12,
+        "name": "Bajuband 15",
+        "category": "Bajuband",
+        "rating": 0,
+        "reviews": 0,
+        "oldprice": 4000,
+        "price": 2000,
+        "discount": 50,
+        "SKU": "PRD-8719",
+        "item-Remaining ": 3,
+        "Type": "all",
+        "description":"",
+        "specificaions":"",
+        "image":[
+            "./bajuband7.2.webp",
+            "./bajuband7.webp",
+            "./bajuband7.1.webp",
+            "./bajuband7.3.webp"
+        ]
+
+
+    },
+    {
+        "id":13,
+        "name": "Sohan Kanthi 22",
+        "category": "Sohan Kanthi",
+        "rating": 0,
+        "reviews": 0,
+        "oldprice": 2999,
+        "price": 1500,
+        "discount": 50,
+        "SKU": "PRD-9701",
+        "item-Remaining ": 3,
+        "Type": "all",
+        "description":"",
+        "specificaions":"",
+        "image":[
+            "./sohankanthi2.webp",
+            "./sohankanthi.webp",
+            "./sohankanthi1.webp",
+            "./sohankanthi.webp"
+        ]
+
+
+    },
+     {
+        "id":14,
+        "name": "Coper Har 11",
+        "category": "Aesthetic Jewellery",
+        "rating": 0,
+        "reviews": 0,
+        "oldprice": 5000,
+        "price": 2300,
+        "discount": 54,
+        "SKU": "PRD-9593",
+        "item-Remaining ": 1,
+        "Type": "all",
+        "description":"",
+        "specificaions":"",
+        "image":[
+            "./coperhar7.1.webp",
+            "./coperhar7.webp",
+            "./coperhar7.2.webp",
+            "./coperhar7.3.webp"
+        ]
+
+
+    },
+    {
+        "id":15,
+        "name": "Bajuband 34",
+        "category": "Bajuband",
+        "rating": 0,
+        "reviews": 0,
+        "oldprice": 4000,
+        "price": 2000,
+        "discount": 50,
+        "SKU": "PRD-8719",
+        "item-Remaining ": 3,
+        "Type": "all",
+        "description":"",
+        "specificaions":"",
+        "image":[
+            "./bajuband7.3.webp",
+            "./bajuband7.webp",
+            "./bajuband7.1.webp",
+            "./bajuband7.2.webp"
+        ]
+
+
+    },
+     {
+        "id":16,
+        "name": "Coper Har 15",
+        "category": "Aesthetic Jewellery",
+        "rating": 0,
+        "reviews": 0,
+        "oldprice": 5000,
+        "price": 2300,
+        "discount": 54,
+        "SKU": "PRD-9593",
+        "item-Remaining ": 1,
+        "Type": "all",
+        "description":"",
+        "specificaions":"",
+        "image":[
+            "./coperhar7.2.webp",
+            "./coperhar7.webp",
+            "./coperhar7.1.webp",
+            "./coperhar7.3.webp"
+        ]
+
+
+    },
+     {
+        "id":17,
+        "name": "Coper Har 19",
+        "category": "Aesthetic Jewellery",
+        "rating": 0,
+        "reviews": 0,
+        "oldprice": 5000,
+        "price": 2300,
+        "discount": 54,
+        "SKU": "PRD-9593",
+        "item-Remaining ": 1,
+        "Type": "all",
+        "description":"",
+        "specificaions":"",
+        "image":[
+            "./coperhar7.3.webp",
+            "./coperhar7.webp",
+            "./coperhar7.1.webp",
+            "./coperhar7.2.webp"
+        ]
+
+
+    },
+    {
+        "id":18,
+        "name": "Sohan Kanthi 44",
+        "category": "Sohan Kanthi",
+        "rating": 0,
+        "reviews": 0,
+        "oldprice": 2999,
+        "price": 1500,
+        "discount": 50,
+        "SKU": "PRD-9701",
+        "item-Remaining ": 3,
+        "Type": "all",
+        "description":"",
+        "specificaions":"",
+        "image":[
+            "./sohankanthi.webp",
+            "./sohankanthi1.webp",
+            "./sohankanthi2.webp",
+            "./sohankanthi.webp"
+        ]
+
+
+    }
+   
+   
+]

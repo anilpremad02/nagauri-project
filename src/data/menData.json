@@ -1,0 +1,434 @@
+
+[
+    {
+        "id":1,
+        "name": "Ring 74.2",
+        "category": "RINGS MEN",
+        "rating": 0,
+        "reviews": 0,
+        "oldprice": 2100,
+        "price": 999,
+        "discount": 52,
+        "SKU": "PRD-3884",
+        "item-Remaining ": 3,
+        "Type": "all",
+        "description":"",
+        "specificaions":"",
+        "image":[
+            "./ring74.2.webp",
+            "./ring74.2.1.webp",
+            "./ring74.2.2.webp",
+            "./ring74.2.3.webp"
+        ]
+
+
+    },
+       {
+        "id":2,
+        "name": "Ring 63.1",
+        "category": "RINGS MEN",
+        "rating": 0,
+        "reviews": 0,
+        "oldprice": 2100,
+        "price": 999,
+        "discount": 52,
+        "SKU": "PRD-1711",
+        "item-Remaining ": 1,
+        "Type": "all",
+        "description":"",
+        "specificaions":"",
+        "image":[
+            "./ring63.1.webp",
+            "./ring63.1.1.webp",
+            "./ring63.1.2.webp",
+            "./ring63.1.3.webp"
+        ]
+
+
+    },
+       {
+        "id":3,
+        "name": "Ring 75",
+        "category": "RINGS MEN",
+        "rating": 0,
+        "reviews": 0,
+        "oldprice": 2100,
+        "price": 999,
+        "discount": 52,
+        "SKU": "PRD-4524",
+        "item-Remaining ": 10,
+        "Type": "all",
+        "description":"",
+        "specificaions":"",
+        "image":[
+            "./ring75.webp",
+            "./ring75.1.webp",
+            "./ring75.2.webp",
+            "./ring75.3.webp"
+        ]
+
+
+    },
+       {
+        "id":4,
+        "name": "Ring 63.3",
+        "category": "RINGS MEN",
+        "rating": 0,
+        "reviews": 0,
+        "oldprice": 2100,
+        "price": 999,
+        "discount": 52,
+        "SKU": "PRD-2540",
+        "item-Remaining ": 1,
+        "Type": "all",
+        "description":"",
+        "specificaions":"",
+        "image":[
+            "./ring63.webp",
+            "./ring63.2.webp",
+            "./ring63.3.webp",
+            "./ring63.4.webp"
+        ]
+
+
+    },
+       {
+        "id":5,
+        "name": "Gold toned kada",
+        "category": "KADA FOR MEN",
+        "rating": 0,
+        "reviews": 0,
+        "oldprice": 5500,
+        "price": 2500,
+        "discount": 55,
+        "SKU": "PRD-7707",
+        "item-Remaining ": 1,
+        "Type": "all",
+        "description":"",
+        "specificaions":"",
+        "image":[
+            "./tonedkada.webp",
+            "./tonedkada1.webp",
+            "./tonedkada2.webp",
+            "./tonedkada3.webp"
+        ]
+
+
+    },
+       {
+        "id":6,
+        "name": "KADA 07",
+        "category": "KADA FOR MEN",
+        "rating": 0,
+        "reviews": 0,
+        "oldprice": 3600,
+        "price": 1800,
+        "discount": 50,
+        "SKU": "PRD-1541",
+        "item-Remaining ": 1,
+        "Type": "all",
+        "description":"",
+        "specificaions":"",
+        "image":[
+            "./kada07.webp",
+            "./kada07.1.webp",
+            "./kada07.2.webp",
+            "./kada07.3.webp"
+        ]
+
+
+    },
+       {
+        "id":7,
+        "name": "KADA 03",
+        "category": "KADA FOR MEN",
+        "rating": 0,
+        "reviews": 0,
+        "oldprice": 3600,
+        "price": 1800,
+        "discount": 50,
+        "SKU": "PRD-7094",
+        "item-Remaining ": 1,
+        "Type": "all",
+        "description":"",
+        "specificaions":"",
+        "image":[
+            "./kada03.webp",
+            "./kada03.1.webp",
+            "./kada03.2.webp",
+            "./kada03.3.webp"
+        ]
+
+
+    },
+       {
+        "id":8,
+        "name": "KADA PLAN",
+        "category": "KADA FOR MEN",
+        "rating": 0,
+        "reviews": 0,
+        "oldprice": 3000,
+        "price": 1500,
+        "discount": 50,
+        "SKU": "PRD-6374",
+        "item-Remaining ": 1,
+        "Type": "all",
+        "description":"",
+        "specificaions":"",
+        "image":[
+            "./kadaplan.webp",
+            "./kadaplan.1.webp",
+            "./kadaplan.2.webp",
+            "./kadaplan.3.webp"
+        ]
+
+
+    },
+       {
+        "id":9,
+        "name": "Bracelet MP 32.1",
+        "category": "Bracelet Micro Polish",
+        "rating": 0,
+        "reviews": 0,
+        "oldprice": 3500,
+        "price": 1500,
+        "discount": 57,
+        "SKU": "PRD-8496",
+        "item-Remaining ": 2,
+        "Type": "all",
+        "description":"",
+        "specificaions":"",
+        "image":[
+            "./bracelet32.1.webp",
+            "./bracelet32.2.webp",
+            "./bracelet32.3.webp",
+            "./bracelet2.webp"
+        ]
+
+
+    },
+       {
+        "id":10,
+        "name": "Bracelet OG 9",
+        "category": "Bracelet One Gram",
+        "rating": 0,
+        "reviews": 0,
+        "oldprice": 22000,
+        "price": 10000,
+        "discount": 55,
+        "SKU": "PRD-1570",
+        "item-Remaining ": 1,
+        "Type": "all",
+        "description":"",
+        "specificaions":"",
+        "image":[
+            "./braceletog.webp",
+            "./braceletog1.webp",
+            "./braceletog3.webp",
+            "./braceletog2.webp"
+        ]
+
+
+    },
+       {
+        "id":11,
+        "name": "Bracelet MP 56",
+        "category": "Bracelet Micro Polish",
+        "rating": 0,
+        "reviews": 0,
+        "oldprice": 3500,
+        "price": 1500,
+        "discount": 57,
+        "SKU": "PRD-8496",
+        "item-Remaining ": 2,
+        "Type": "all",
+        "description":"",
+        "specificaions":"",
+        "image":[
+            "./bracelet32.3.webp",
+            "./bracelet32.1.webp",
+            "./bracelet32.2.webp",
+            "./bracelet2.webp"
+        ]
+
+
+    },
+       {
+        "id":12,
+        "name": "IMPORTED JEWELLERY",
+        "category": "Chain Big 05",
+        "rating": 0,
+        "reviews": 0,
+        "oldprice": 19000,
+        "price": 9500,
+        "discount": 50,
+        "SKU": "PRD-5689",
+        "item-Remaining ": 1,
+        "Type": "all",
+        "description":"",
+        "specificaions":"",
+        "image":[
+            "./chainbig1.webp",
+            "./chainbig.webp",
+            "./chainbig2.webp",
+            "./chainbig3.webp"
+        ]
+
+
+    },
+       {
+        "id":13,
+        "name": "Ring 56.3",
+        "category": "RINGS MEN",
+        "rating": 0,
+        "reviews": 0,
+        "oldprice": 2100,
+        "price": 999,
+        "discount": 52,
+        "SKU": "PRD-3884",
+        "item-Remaining ": 3,
+        "Type": "all",
+        "description":"",
+        "specificaions":"",
+        "image":[
+            "./ring74.2.1.webp",
+            "./ring74.2.webp",
+            "./ring74.2.2.webp",
+            "./ring74.2.3.webp"
+        ]
+
+
+    },
+       {
+        "id":15,
+        "name": "Ring 34.5",
+        "category": "RINGS MEN",
+        "rating": 0,
+        "reviews": 0,
+        "oldprice": 2100,
+        "price": 999,
+        "discount": 52,
+        "SKU": "PRD-3884",
+        "item-Remaining ": 3,
+        "Type": "all",
+        "description":"",
+        "specificaions":"",
+        "image":[
+            "./ring74.2.2.webp",
+            "./ring74.2.webp",
+            "./ring74.2.1.webp",
+            "./ring74.2.3.webp"
+        ]
+
+
+    },
+       {
+        "id":16,
+        "name": "Ring 41.4",
+        "category": "RINGS MEN",
+        "rating": 0,
+        "reviews": 0,
+        "oldprice": 2100,
+        "price": 999,
+        "discount": 52,
+        "SKU": "PRD-3884",
+        "item-Remaining ": 3,
+        "Type": "all",
+        "description":"",
+        "specificaions":"",
+        "image":[
+            "./ring74.3.3.webp",
+            "./ring74.2.webp",
+            "./ring74.2.1.webp",
+            "./ring74.2.2.webp"
+        ]
+
+
+    },
+    {
+           "id":17,
+        "name": "Ring 53",
+        "category": "RINGS MEN",
+        "rating": 0,
+        "reviews": 0,
+        "oldprice": 2100,
+        "price": 999,
+        "discount": 52,
+        "SKU": "PRD-2540",
+        "item-Remaining ": 1,
+        "Type": "all",
+        "description":"",
+        "specificaions":"",
+        "image":[
+            "./ring63.3.webp",
+            "./ring63.webp",
+            "./ring63.2.webp",
+            "./ring63.4.webp"
+        ]
+    },
+{
+       "id":18,
+        "name": "Ring 73",
+        "category": "RINGS MEN",
+        "rating": 0,
+        "reviews": 0,
+        "oldprice": 2100,
+        "price": 999,
+        "discount": 52,
+        "SKU": "PRD-2540",
+        "item-Remaining ": 1,
+        "Type": "all",
+        "description":"",
+        "specificaions":"",
+        "image":[
+            "./ring63.4.webp",
+            "./ring63.webp",
+            "./ring63.2.webp",
+            "./ring63.3.webp"
+        ]
+},
+{
+ "id":19,
+        "name": "KADA PLAN 1.0",
+        "category": "KADA FOR MEN",
+        "rating": 0,
+        "reviews": 0,
+        "oldprice": 3000,
+        "price": 1500,
+        "discount": 50,
+        "SKU": "PRD-6374",
+        "item-Remaining ": 1,
+        "Type": "all",
+        "description":"",
+        "specificaions":"",
+        "image":[
+            "./kadaplan.1.webp",
+            "./kadaplan.webp",
+            "./kadaplan.2.webp",
+            "./kadaplan.3.webp"
+        ]
+},
+{
+     "id":20,
+        "name": "Chain One Gram 0.1",
+        "category": "Chain Big 05",
+        "rating": 0,
+        "reviews": 0,
+        "oldprice": 19000,
+        "price": 9500,
+        "discount": 50,
+        "SKU": "PRD-5689",
+        "item-Remaining ": 1,
+        "Type": "all",
+        "description":"",
+        "specificaions":"",
+        "image":[
+            "./chainbig2.webp",
+            "./chainbig1.webp",
+            "./chainbig.webp",
+            "./chainbig3.webp"
+        ]
+}
+
+
+]

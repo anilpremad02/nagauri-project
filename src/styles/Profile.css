@@ -1,0 +1,1343 @@
+.pfPage {
+  font-family: Arial, Helvetica, sans-serif;
+  width: 100%;
+  min-height: 75vh;
+  padding: 40px 3% 80px;
+  background: #f8f3e9;
+}
+
+.pfInner {
+  max-width: 1800px;
+  margin: 0 auto;
+}
+
+
+.pfCrumb {
+  font-size: 16px;
+  color: #666;
+  margin-bottom: 20px;
+}
+
+.pfCrumb a {
+  color: #666;
+  text-decoration: none;
+}
+
+.pfCrumb a:hover {
+  color: #8b5e00;
+}
+
+
+.pfLayout {
+  display: grid;
+  grid-template-columns: 312px 1fr;
+  gap: 40px;
+  align-items: start;
+}
+
+
+.pfAvatar {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 26px;
+}
+
+.pfAvatar img {
+  width: 100px;
+  height: 100px;
+  object-fit: contain;
+}
+
+.pfNameBadge {
+  padding: 6px 12px;
+  border: 1px solid #c99a20;
+  border-radius: 4px;
+  background: #fffaf0;
+  color: #b8860b;
+  font-size: 17px;
+  font-weight: 500;
+  max-width: 100%;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.pfMenu {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.pfMenuBtn {
+  height: 58px;
+  padding: 0 24px;
+  border: none;
+  border-radius: 30px;
+  background: transparent;
+  color: #222;
+  font-size: 18px;
+  font-weight: 500;
+  text-align: left;
+  letter-spacing: 0.2px;
+  cursor: pointer;
+  transition: background 0.25s ease, color 0.25s ease;
+}
+
+.pfMenuBtn:hover {
+  background: #efe5cd;
+}
+
+.pfMenuBtn.active {
+  background: #b0600a;
+  color: #fff;
+  font-weight: 700;
+}
+
+.pfSignOut {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 6px;
+  padding: 0 24px;
+  height: 44px;
+  border: none;
+  background: none;
+  color: #b0600a;
+  font-size: 16px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.pfSignOut:hover {
+  color: #e53935;
+}
+
+
+.pfTitle {
+  font-size: 40px;
+  font-weight: 700;
+  color: #111;
+  margin-bottom: 26px;
+}
+
+.pfTitleRow {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.pfCard {
+  padding: 38px 40px 42px;
+  border: 1px solid #111;
+  border-radius: 18px;
+  background: transparent;
+}
+
+.pfCardHead {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 34px;
+}
+
+.pfCard h2 {
+  font-size: 26px;
+  font-weight: 700;
+  color: #111;
+}
+
+
+.pfBtnGroup {
+  display: flex;
+  gap: 12px;
+}
+
+.pfBtn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: 44px;
+  padding: 0 30px;
+  border: 2px solid #b0600a;
+  border-radius: 30px;
+  background: #b0600a;
+  color: #fff;
+  font-size: 16px;
+  font-weight: 700;
+  text-decoration: none;
+  cursor: pointer;
+  transition: transform 0.25s ease, background 0.25s ease;
+}
+
+.pfBtn:hover {
+  transform: translateY(-2px);
+  background: #96520a;
+  border-color: #96520a;
+}
+
+.pfBtnOutline {
+  background: transparent;
+  color: #b0600a;
+}
+
+.pfBtnOutline:hover {
+  background: #fff3d6;
+  color: #96520a;
+}
+
+
+.pfForm {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 26px 24px;
+}
+
+.pfField {
+  display: flex;
+  flex-direction: column;
+}
+
+.pfField label {
+  font-size: 14px;
+  color: #222;
+  margin-bottom: 8px;
+}
+
+.pfField input,
+.pfField select {
+  height: 54px;
+  padding: 0 16px;
+  border: 1px solid #cfc7b2;
+  border-radius: 12px;
+  background: #f8f3e9;
+  color: #222;
+  font-size: 17px;
+  font-family: inherit;
+  outline: none;
+  transition: border-color 0.25s ease, background 0.25s ease;
+}
+
+
+.pfField input[readonly] {
+  color: #8a8a8a;
+  cursor: default;
+}
+
+.pfField input:not([readonly]):focus,
+.pfField select:focus {
+  border-color: #b0600a;
+  background: #fff;
+}
+
+.pfField input.err {
+  border-color: #e53935;
+}
+
+.pfField small {
+  margin-top: 6px;
+  font-size: 12px;
+  color: #e53935;
+}
+
+
+.pfAddrGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
+  gap: 24px;
+  max-width: 1150px;
+}
+
+.pfAddCard {
+  min-height: 277px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding: 20px;
+  border: 2px dashed #b0600a;
+  border-radius: 18px;
+  background: transparent;
+  font-family: inherit;
+  cursor: pointer;
+  transition: background 0.25s ease, transform 0.25s ease;
+}
+
+.pfAddCard:hover {
+  background: #fff3d6;
+  transform: translateY(-2px);
+}
+
+.pfAddCircle {
+  width: 58px;
+  height: 58px;
+  margin-bottom: 14px;
+  border-radius: 50%;
+  background: #b0600a;
+  color: #fff;
+  font-size: 26px;
+  line-height: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.pfAddCard strong {
+  font-size: 18px;
+  font-weight: 500;
+  color: #b0600a;
+  letter-spacing: 0.2px;
+}
+
+.pfAddCard small {
+  font-size: 13px;
+  color: #888;
+}
+
+
+.pfAddr {
+  position: relative;
+  min-height: 277px;
+  display: flex;
+  flex-direction: column;
+  padding: 26px 28px;
+  border-radius: 18px;
+  background: #fff3d6;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.06);
+  font-size: 16px;
+  line-height: 1.65;
+  color: #333;
+}
+
+.pfAddr strong {
+  display: block;
+  margin-bottom: 8px;
+  padding-right: 80px;
+  font-size: 19px;
+  color: #111;
+}
+
+.pfAddrPhone {
+  margin-top: auto;
+  padding-top: 14px;
+  font-weight: 500;
+}
+
+.pfAddrActions {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  display: flex;
+  gap: 4px;
+}
+
+.pfAddrActions button {
+  width: 34px;
+  height: 34px;
+  border: none;
+  border-radius: 50%;
+  background: transparent;
+  color: #666;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background 0.25s ease, color 0.25s ease;
+}
+
+.pfAddrActions button:hover {
+  background: #fff;
+  color: #b0600a;
+}
+
+.pfAddrActions button.del:hover {
+  color: #e53935;
+}
+
+/* address modal */
+.pfModalWide {
+  max-width: 720px;
+}
+
+.pfModalWide h3 {
+  margin-bottom: 22px;
+}
+
+.pfField.pfFull {
+  grid-column: 1 / -1;
+}
+
+.pfModalBtns {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+  margin-top: 26px;
+}
+
+@media (max-width: 480px) {
+  .pfAddrGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .pfAddCard,
+  .pfAddr {
+    min-height: 220px;
+  }
+
+  .pfModalBtns {
+    flex-direction: column-reverse;
+  }
+
+  .pfModalBtns .pfBtn {
+    width: 100%;
+  }
+}
+
+
+.pfEmpty {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 10px;
+  padding: 60px 20px;
+}
+
+.pfEmpty i {
+  font-size: 52px;
+  color: #d4d4d4;
+  line-height: 1;
+}
+
+.pfEmpty h3 {
+  margin-top: 8px;
+  font-size: 24px;
+  color: #222;
+}
+
+.pfEmpty p {
+  font-size: 16px;
+  color: #888;
+}
+
+.pfLinkBtn {
+  margin-top: 14px;
+}
+
+
+.pfToast {
+  position: fixed;
+  left: 50%;
+  bottom: 30px;
+  transform: translate(-50%, 20px);
+  padding: 12px 26px;
+  border-radius: 30px;
+  background: #111;
+  color: #fff;
+  font-size: 14px;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.3s ease, transform 0.3s ease;
+  z-index: 2000;
+}
+
+.pfToast.show {
+  opacity: 1;
+  transform: translate(-50%, 0);
+}
+
+.pfLogoutOverlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.3);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 9999;
+  padding: 20px;
+}
+
+.pfLogoutModal {
+  width: 100%;
+  max-width: 370px;
+  background: #fff;
+  border-radius: 28px;
+  padding: 28px 25px;
+  text-align: center;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.15);
+  animation: pfModalShow 0.2s ease;
+}
+
+.pfLogoutIcon {
+  width: 74px;
+  height: 74px;
+  border: 3px solid #b8750b;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 25px;
+  color: #b8750b;
+  font-size: 38px;
+}
+
+.pfLogoutModal h3 {
+  font-size: 22px;
+  font-weight: 600;
+  line-height: 1.45;
+  color: #222;
+  margin: 0 auto 27px;
+  max-width: 290px;
+}
+
+.pfLogoutActions {
+  display: flex;
+  justify-content: center;
+  gap: 18px;
+}
+
+.pfLogoutActions button {
+  min-width: 118px;
+  padding: 12px 22px;
+  border-radius: 30px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.pfLogoutCancel {
+  background: #fff;
+  color: #b8750b;
+  border: 1px solid #d6ad70;
+}
+
+.pfLogoutCancel:hover {
+  background: #fff7eb;
+}
+
+.pfLogoutConfirm {
+  background: #b8750b;
+  color: #fff;
+  border: 1px solid #b8750b;
+}
+
+.pfLogoutConfirm:hover {
+  background: #965d08;
+}
+
+@keyframes pfModalShow {
+  from {
+    opacity: 0;
+    transform: scale(0.9);
+  }
+
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@media (max-width: 400px) {
+  .pfLogoutActions {
+    gap: 10px;
+  }
+
+  .pfLogoutActions button {
+    min-width: 105px;
+    padding: 11px 16px;
+  }
+}
+@media (max-width: 1100px) {
+  .pfLayout {
+    grid-template-columns: 250px 1fr;
+    gap: 28px;
+  }
+
+  .pfMenuBtn {
+    font-size: 16px;
+    height: 52px;
+  }
+}
+
+@media (max-width: 900px) {
+  .pfPage {
+    padding: 28px 4% 60px;
+  }
+
+  .pfLayout {
+    grid-template-columns: 1fr;
+    gap: 26px;
+  }
+
+  .pfAvatar {
+    flex-direction: row;
+    justify-content: flex-start;
+    margin-bottom: 0;
+  }
+
+  .pfAvatar img {
+    width: 64px;
+    height: 64px;
+  }
+
+  
+  .pfMenu {
+    flex-direction: row;
+    align-items: center;
+    gap: 10px;
+    margin-top: 16px;
+    overflow-x: auto;
+    padding-bottom: 6px;
+    scrollbar-width: none;
+  }
+
+  .pfMenu::-webkit-scrollbar {
+    display: none;
+  }
+
+  .pfMenuBtn,
+  .pfSignOut {
+    flex-shrink: 0;
+    white-space: nowrap;
+    height: 44px;
+    padding: 0 20px;
+    font-size: 14px;
+  }
+
+  .pfSignOut {
+    margin-top: 0;
+  }
+
+  .pfTitle {
+    font-size: 30px;
+    margin-bottom: 18px;
+  }
+}
+
+@media (max-width: 700px) {
+  .pfCard {
+    padding: 24px 18px 28px;
+  }
+
+  .pfCardHead {
+    margin-bottom: 24px;
+  }
+
+  .pfCard h2 {
+    font-size: 21px;
+  }
+
+  .pfForm {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  .pfField input,
+  .pfField select {
+    height: 50px;
+    font-size: 16px;
+  }
+
+  .pfBtn {
+    height: 40px;
+    padding: 0 18px;
+    font-size: 13px;
+  }
+}
+
+@media (max-width: 480px) {
+  .pfTitle {
+    font-size: 26px;
+  }
+
+  .pfCardHead {
+    flex-wrap: wrap;
+  }
+}
+
+
+.pfOrderTabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin-bottom: 30px;
+}
+
+.pfOrderTab {
+  height: 46px;
+  padding: 0 26px;
+  border: 1.5px solid #b0600a;
+  border-radius: 30px;
+  background: transparent;
+  color: #b0600a;
+  font-size: 17px;
+  cursor: pointer;
+  transition: background 0.25s ease, color 0.25s ease;
+}
+
+.pfOrderTab:hover {
+  background: #fff3d6;
+}
+
+.pfOrderTab.active {
+  background: #b0600a;
+  color: #fff;
+}
+
+.pfOrders {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.pfOrderCard {
+  display: flex;
+  gap: 28px;
+  padding: 24px;
+  border-radius: 14px;
+  background: #fff3d6;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+}
+
+.pfOrderImg {
+  flex: 0 0 180px;
+  width: 180px;
+  height: 180px;
+  border-radius: 8px;
+  overflow: hidden;
+  background: #f1e8d2;
+}
+
+.pfOrderImg img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.pfOrderBody {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.pfOrderHead {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 14px;
+}
+
+.pfOrderId {
+  font-size: 17px;
+  font-weight: 500;
+  color: #333;
+}
+
+.pfOrderDate {
+  margin-top: 3px;
+  font-size: 13px;
+  color: #999;
+}
+
+.pfOrderTags {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+}
+
+.pfTag {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 14px;
+  border-radius: 20px;
+  background: #eef0f5;
+  color: #5b6b8c;
+  font-size: 13px;
+}
+
+.pfTagDot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: currentColor;
+}
+
+
+.pfStatus.pending,
+.pfStatus.confirmed,
+.pfStatus.shipped {
+  background: #e9eef8;
+  color: #3f5a94;
+}
+
+.pfStatus.delivered {
+  background: #e6f6ec;
+  color: #0a9a4b;
+}
+
+.pfStatus.cancelled {
+  background: #fdecea;
+  color: #e53935;
+}
+
+.pfOrderName {
+  margin-top: 14px;
+  font-size: 19px;
+  font-weight: 600;
+  color: #111;
+}
+
+.pfOrderName small {
+  margin-left: 6px;
+  font-size: 13px;
+  font-weight: 500;
+  color: #888;
+}
+
+.pfOrderFoot {
+  margin-top: auto;
+  padding-top: 16px;
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 14px;
+}
+
+.pfOrderPrice {
+  font-size: 30px;
+  font-weight: 700;
+  color: #8b5e00;
+}
+
+.pfTrackBtn {
+  height: 44px;
+  font-weight: 500;
+}
+
+.pfModalBack {
+  position: fixed;
+  inset: 0;
+  z-index: 3000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  background: rgba(0, 0, 0, 0.55);
+}
+
+.pfModal {
+  position: relative;
+  width: 100%;
+  max-width: 480px;
+  max-height: 90vh;
+  overflow-y: auto;
+  padding: 30px 28px 28px;
+  border-radius: 16px;
+  background: #fffaf0;
+}
+
+.pfModal h3 {
+  font-size: 22px;
+  color: #111;
+  padding-right: 30px;
+}
+
+.pfModalClose {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  border: none;
+  background: none;
+  font-size: 18px;
+  color: #555;
+  cursor: pointer;
+}
+
+.pfModalSub {
+  margin-top: 4px;
+  font-size: 13px;
+  color: #888;
+}
+
+.pfCancelled {
+  margin: 22px 0;
+  padding: 12px 16px;
+  border-radius: 8px;
+  background: #fdecea;
+  color: #e53935;
+  font-weight: 600;
+}
+
+
+.pfTrack {
+  list-style: none;
+  margin: 24px 0 22px;
+}
+
+.pfTrack li {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding-bottom: 22px;
+  font-size: 15px;
+  color: #9a9a9a;
+}
+
+.pfTrack li:last-child {
+  padding-bottom: 0;
+}
+
+.pfTrackDot {
+  position: relative;
+  z-index: 1;
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background: #ddd;
+  border: 3px solid #fffaf0;
+  box-shadow: 0 0 0 1px #ddd;
+}
+
+
+.pfTrack li:not(:last-child)::after {
+  content: "";
+  position: absolute;
+  left: 7px;
+  top: 16px;
+  width: 2px;
+  height: calc(100% - 4px);
+  background: #ddd;
+}
+
+.pfTrack li.done {
+  color: #111;
+  font-weight: 600;
+}
+
+.pfTrack li.done .pfTrackDot {
+  background: #b0600a;
+  box-shadow: 0 0 0 1px #b0600a;
+}
+
+.pfTrack li.done:not(:last-child)::after {
+  background: #b0600a;
+}
+
+.pfModalItems {
+  list-style: none;
+  padding-top: 16px;
+  border-top: 1px dashed #d6c48d;
+  font-size: 15px;
+  color: #333;
+}
+
+.pfModalItems li {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 8px;
+}
+
+.pfModalTotal {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 12px;
+  padding-top: 14px;
+  border-top: 1px solid #222;
+  font-size: 18px;
+}
+
+.pfModalTotal strong {
+  color: #8b5e00;
+}
+
+.pfCancelBtn {
+  width: 100%;
+  margin-top: 22px;
+}
+
+
+@media (max-width: 900px) {
+  .pfOrderCard {
+    gap: 18px;
+    padding: 16px;
+  }
+
+  .pfOrderImg {
+    flex-basis: 120px;
+    width: 120px;
+    height: 120px;
+  }
+
+  .pfOrderPrice {
+    font-size: 24px;
+  }
+}
+
+@media (max-width: 600px) {
+  .pfOrderTab {
+    height: 40px;
+    padding: 0 18px;
+    font-size: 14px;
+  }
+
+  .pfOrderCard {
+    flex-direction: column;
+  }
+
+  .pfOrderImg {
+    flex-basis: auto;
+    width: 100%;
+    height: 200px;
+  }
+
+  .pfOrderName {
+    font-size: 17px;
+  }
+
+  .pfOrderPrice {
+    font-size: 22px;
+  }
+}
+
+
+.pfField textarea {
+  width: 100%;
+  min-height: 90px;
+  padding: 12px 16px;
+  border: 1px solid #cfc7b2;
+  border-radius: 8px;
+  background: #fff;
+  color: #222;
+  font-size: 14px;
+  font-family: inherit;
+  resize: vertical;
+  outline: none;
+  transition: border-color 0.25s ease, background 0.25s ease;
+}
+
+.pfField textarea:focus {
+  border-color: #b0600a;
+  background: #fff;
+}
+
+.pfPrimaryAddress {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px;
+  border: 1px solid #e4d8c3;
+  border-radius: 6px;
+  background: #fffaf0;
+  color: #493b28;
+  font-size: 13px;
+}
+
+.pfPrimaryAddress input {
+  width: 16px;
+  height: 16px;
+  accent-color: #b8750b;
+}
+
+.pfSavedAddressHead {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  padding-right: 76px;
+  margin-bottom: 8px;
+}
+
+.pfSavedAddressHead strong {
+  margin: 0;
+  padding: 0;
+}
+
+.pfPrimaryBadge {
+  flex-shrink: 0;
+  color: #a66508;
+  background: #fff2d9;
+  border: 1px solid #e7c98f;
+  border-radius: 20px;
+  padding: 4px 9px;
+  font-size: 10px;
+  font-weight: 700;
+  line-height: 1.4;
+}
+
+.pfAddrDetails {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  font-size: 14px;
+  line-height: 1.55;
+  overflow-wrap: anywhere;
+}
+
+.pfAddrDetails p {
+  margin: 0;
+}
+
+.pfAddrNickname {
+  color: #8b5e00;
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.pfAddrPhone {
+  margin-top: auto;
+  padding-top: 14px;
+  font-weight: 600;
+}
+
+@media (max-width: 600px) {
+  .pfSavedAddressHead {
+    align-items: flex-start;
+    flex-direction: column;
+    padding-right: 0;
+  }
+
+  .pfPrimaryBadge {
+    margin-bottom: 8px;
+  }
+}
+
+
+.pfAddressScreen {
+  position: fixed;
+  inset: 0;
+  z-index: 10000;
+  width: 100%;
+  height: 100%;
+  min-height: 100vh;
+  overflow-y: auto;
+  background: #f8f3e9;
+  padding: 34px 28px 60px;
+}
+
+.pfAddressScreenInner {
+  width: 100%;
+  max-width: 1120px;
+  margin: 0 auto;
+}
+
+.pfAddressBack {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  border: 0;
+  padding: 8px 0;
+  margin-bottom: 22px;
+  background: transparent;
+  color: #55472e;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.pfAddressBack:hover {
+  color: #a66308;
+}
+
+.pfAddressPageHeading {
+  margin-bottom: 24px;
+}
+
+.pfAddressPageHeading > span {
+  display: block;
+  margin-bottom: 7px;
+  color: #a66308;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+}
+
+.pfAddressPageHeading h1 {
+  margin: 0 0 7px;
+  color: #171717;
+  font-size: clamp(25px, 3vw, 34px);
+  font-weight: 700;
+}
+
+.pfAddressPageHeading p {
+  margin: 0;
+  color: #777;
+  font-size: 14px;
+}
+
+.pfAddressFormCard {
+  width: 100%;
+  padding: 26px 28px;
+  border: 1px solid #e3dac8;
+  border-radius: 7px;
+  background: #fff;
+  box-shadow: 0 3px 12px rgba(49, 35, 12, 0.05);
+}
+
+.pfAddressFormIntro {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  padding-bottom: 20px;
+  margin-bottom: 22px;
+  border-bottom: 1px solid #e9e4da;
+}
+
+.pfAddressFormIcon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 42px;
+  height: 42px;
+  flex: 0 0 42px;
+  border-radius: 50%;
+  background: #f8f1e5;
+  color: #ae710e;
+  font-size: 19px;
+}
+
+.pfAddressFormIntro strong {
+  display: block;
+  color: #292929;
+  font-size: 15px;
+}
+
+.pfAddressFormIntro p {
+  margin: 3px 0 0;
+  color: #888;
+  font-size: 12px;
+}
+
+.pfAddressFullForm {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px 16px;
+}
+
+.pfAddressFullForm .pfField {
+  min-width: 0;
+}
+
+.pfAddressFullForm .pfField label {
+  display: block;
+  margin-bottom: 8px;
+  color: #98600b;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.35px;
+}
+
+.pfAddressFullForm .pfField input,
+.pfAddressFullForm .pfField select,
+.pfAddressFullForm .pfField textarea {
+  box-sizing: border-box;
+  width: 100%;
+  min-height: 43px;
+  padding: 11px 13px;
+  border: 1px solid #d9d2c4;
+  border-radius: 5px;
+  background: #fff;
+  color: #292929;
+  font-family: inherit;
+  font-size: 13px;
+  outline: none;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.pfAddressFullForm .pfField textarea {
+  min-height: 86px;
+  resize: vertical;
+}
+
+.pfAddressFullForm .pfField input:focus,
+.pfAddressFullForm .pfField select:focus,
+.pfAddressFullForm .pfField textarea:focus {
+  border-color: #b8750b;
+  box-shadow: 0 0 0 3px rgba(184, 117, 11, 0.1);
+}
+
+.pfAddressFullForm .pfField input.err,
+.pfAddressFullForm .pfField select.err,
+.pfAddressFullForm .pfField textarea.err {
+  border-color: #d33b36;
+}
+
+.pfAddressFullForm .pfField small,
+.pfValidationError {
+  display: block;
+  margin-top: 6px;
+  color: #c62828;
+  font-size: 11px;
+  line-height: 1.4;
+}
+
+.pfAddressFullForm .pfFull {
+  grid-column: 1 / -1;
+}
+
+.pfAddressFullForm .pfPrimaryAddress {
+  margin-top: 0;
+}
+
+.pfAddressFormActions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+  padding-top: 22px;
+  margin-top: 22px;
+  border-top: 1px solid #e9e4da;
+}
+
+.pfAddrDetails {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  font-size: 14px;
+  line-height: 1.55;
+  overflow-wrap: anywhere;
+}
+
+.pfAddrDetails p {
+  margin: 0;
+}
+
+.pfAddrPhone {
+  padding-top: 7px;
+  font-weight: 600;
+}
+
+@media (max-width: 700px) {
+  .pfAddressScreen {
+    padding: 22px 14px 40px;
+  }
+
+  .pfAddressFormCard {
+    padding: 20px 16px;
+  }
+
+  .pfAddressFullForm {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .pfAddressFullForm .pfFull {
+    grid-column: auto;
+  }
+
+  .pfAddressFormActions {
+    flex-direction: column-reverse;
+  }
+
+  .pfAddressFormActions button {
+    width: 100%;
+  }
+}

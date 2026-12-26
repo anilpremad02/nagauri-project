@@ -1,0 +1,341 @@
+[
+    {
+        "id":1,
+        "name": "Bracelet OG 9",
+        "category": "Bracelet One Gram",
+        "rating": 0,
+        "reviews": 0,
+        "oldprice": 22000,
+        "price": 10000,
+        "discount": 55,
+        "SKU": "PRD-1570",
+        "item-Remaining ": 1,
+        "Type": "all",
+        "description":"",
+        "specificaions":"",
+        "image":[
+            "./bracelet8.webp",
+            "./bracelet8.1.webp",
+            "./bracelet8.2.webp",
+            "./bracelet8.3.webp"
+        ]
+
+
+    },
+    {
+        "id":2,
+        "name": "Bracelet OG 8",
+        "category": "Bracelet One Gram",
+        "rating": 0,
+        "reviews": 0,
+        "oldprice": 23000,
+        "price": 10500,
+        "discount": 54,
+        "SKU": "PRD-3816",
+        "item-Remaining ": 1,
+        "Type": "all",
+        "description":"",
+        "specificaions":"",
+        "image":[
+            "./braceletog.webp",
+            "./braceletog1.webp",
+            "./braceletog3.webp",
+            "./braceletog2.webp"
+        ]
+
+
+    },
+    
+    {
+        "id":3,
+        "name": "Bracelet OG 10",
+        "category": "Bracelet One Gram",
+        "rating": 0,
+        "reviews": 0,
+        "oldprice": 22000,
+        "price": 10000,
+        "discount": 55,
+        "SKU": "PRD-1570",
+        "item-Remaining ": 1,
+        "Type": "all",
+        "description":"",
+        "specificaions":"",
+        "image":[
+            "./bracelet8.1.webp",
+            "./braceletog1.webp",
+            "./braceletog3.webp",
+            "./braceletog2.webp"
+        ]
+
+
+    },
+    {
+        "id":4,
+        "name": "Bracelet OG 11",
+        "category": "Bracelet One Gram",
+        "rating": 0,
+        "reviews": 0,
+        "oldprice": 22000,
+        "price": 10000,
+        "discount": 55,
+        "SKU": "PRD-1570",
+        "item-Remaining ": 1,
+        "Type": "all",
+        "description":"",
+        "specificaions":"",
+        "image":[
+            "./bracelet8.2.webp",
+            "./braceletog1.webp",
+            "./braceletog3.webp",
+            "./braceletog2.webp"
+        ]
+
+
+    },
+    {
+        "id":5,
+        "name": "Bracelet OG 12",
+        "category": "Bracelet One Gram",
+        "rating": 0,
+        "reviews": 0,
+        "oldprice": 22000,
+        "price": 10000,
+        "discount": 55,
+        "SKU": "PRD-1570",
+        "item-Remaining ": 1,
+        "Type": "all",
+        "description":"",
+        "specificaions":"",
+        "image":[
+            "./bracelet8.3.webp",
+            "./braceletog1.webp",
+            "./braceletog3.webp",
+            "./braceletog2.webp"
+        ]
+
+
+    },
+    {
+        "id":6,
+        "name": "Bracelet OG 13",
+        "category": "Bracelet One Gram",
+        "rating": 0,
+        "reviews": 0,
+        "oldprice": 22000,
+        "price": 10000,
+        "discount": 55,
+        "SKU": "PRD-1570",
+        "item-Remaining ": 1,
+        "Type": "all",
+        "description":"",
+        "specificaions":"",
+        "image":[
+            "./bracelet8.4.webp",
+            "./braceletog1.webp",
+            "./braceletog3.webp",
+            "./braceletog2.webp"
+        ]
+
+
+    },
+    {
+        "id":7,
+        "name": "CHAIN OG 0.1",
+        "category": "Chain One Gram",
+        "rating": 0,
+        "reviews": 0,
+        "oldprice": 26000,
+        "price": 11000,
+        "discount": 58,
+        "SKU": "PRD-8911",
+        "item-Remaining ": 1,
+        "Type": "all",
+        "description":"",
+        "specificaions":"",
+        "image":[
+            "./chainog1.webp",
+            "./chainog2.webp",
+            "./chainog3.webp",
+            "./chainog4.webp"
+        ]
+
+
+    },
+    {
+        "id":8,
+        "name": "CHAIN OG 1.1",
+        "category": "Chain One Gram",
+        "rating": 0,
+        "reviews": 0,
+        "oldprice": 26000,
+        "price": 11000,
+        "discount": 58,
+        "SKU": "PRD-8911",
+        "item-Remaining ": 1,
+        "Type": "all",
+        "description":"",
+        "specificaions":"",
+        "image":[
+            "./chainog5.webp",
+            "./chainog2.webp",
+            "./chainog3.webp",
+            "./chainog4.webp"
+        ]
+
+
+    }, {
+        "id":9,
+        "name": "CHAIN OG 2.1",
+        "category": "Chain One Gram",
+        "rating": 0,
+        "reviews": 0,
+        "oldprice": 26000,
+        "price": 11000,
+        "discount": 58,
+        "SKU": "PRD-8911",
+        "item-Remaining ": 1,
+        "Type": "all",
+        "description":"",
+        "specificaions":"",
+        "image":[
+            "./chainog6.webp",
+            "./chainog2.webp",
+            "./chainog3.webp",
+            "./chainog4.webp"
+        ]
+
+
+    }, {
+        "id":10,
+        "name": "CHAIN OG 8.1",
+        "category": "Chain One Gram",
+        "rating": 0,
+        "reviews": 0,
+        "oldprice": 26000,
+        "price": 11000,
+        "discount": 58,
+        "SKU": "PRD-8911",
+        "item-Remaining ": 1,
+        "Type": "all",
+        "description":"",
+        "specificaions":"",
+        "image":[
+            "./chainog8.webp",
+            "./chainog2.webp",
+            "./chainog3.webp",
+            "./chainog4.webp"
+        ]
+
+
+    }, {
+        "id":11,
+        "name": "CHAIN OG 4.1",
+        "category": "Chain One Gram",
+        "rating": 0,
+        "reviews": 0,
+        "oldprice": 26000,
+        "price": 11000,
+        "discount": 58,
+        "SKU": "PRD-8911",
+        "item-Remaining ": 1,
+        "Type": "all",
+        "description":"",
+        "specificaions":"",
+        "image":[
+            "./chainog9.webp",
+            "./chainog2.webp",
+            "./chainog3.webp",
+            "./chainog4.webp"
+        ]
+
+
+    }, {
+        "id":12,
+        "name": "CHAIN OG 5.1",
+        "category": "Chain One Gram",
+        "rating": 0,
+        "reviews": 0,
+        "oldprice": 26000,
+        "price": 11000,
+        "discount": 58,
+        "SKU": "PRD-8911",
+        "item-Remaining ": 1,
+        "Type": "all",
+        "description":"",
+        "specificaions":"",
+        "image":[
+            "./chainog7.webp",
+            "./chainog2.webp",
+            "./chainog3.webp",
+            "./chainog4.webp"
+        ]
+
+
+    }, {
+        "id":13,
+        "name": "CHAIN OG 12",
+        "category": "Chain One Gram",
+        "rating": 0,
+        "reviews": 0,
+        "oldprice": 26000,
+        "price": 11000,
+        "discount": 58,
+        "SKU": "PRD-8911",
+        "item-Remaining ": 1,
+        "Type": "all",
+        "description":"",
+        "specificaions":"",
+        "image":[
+            "./chainog2.webp",
+            "./chainog1.webp",
+            "./chainog3.webp",
+            "./chainog4.webp"
+        ]
+
+
+    }, {
+        "id":14,
+        "name": "CHAIN OG 19.1",
+        "category": "Chain One Gram",
+        "rating": 0,
+        "reviews": 0,
+        "oldprice": 26000,
+        "price": 11000,
+        "discount": 58,
+        "SKU": "PRD-8911",
+        "item-Remaining ": 1,
+        "Type": "all",
+        "description":"",
+        "specificaions":"",
+        "image":[
+            "./chainog3.webp",
+            "./chainog1.webp",
+            "./chainog2.webp",
+            "./chainog4.webp"
+        ]
+
+
+    }, {
+        "id":15,
+        "name": "CHAIN OG 21.1",
+        "category": "Chain One Gram",
+        "rating": 0,
+        "reviews": 0,
+        "oldprice": 26000,
+        "price": 11000,
+        "discount": 58,
+        "SKU": "PRD-8911",
+        "item-Remaining ": 1,
+        "Type": "all",
+        "description":"",
+        "specificaions":"",
+        "image":[
+            "./chainog4.webp",
+            "./chainog1.webp",
+            "./chainog2.webp",
+            "./chainog3.webp"
+        ]
+
+
+    }
+]

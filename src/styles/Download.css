@@ -1,0 +1,144 @@
+
+.download {
+  width: 100%;
+  background: linear-gradient(
+    to right,
+    #ae6808,
+    #dba714
+  );
+
+  padding: 30px 50px;
+}
+
+.downloadContainer {
+  width: 100%;
+  min-height: 330px;
+
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+
+  gap: 30px;
+}
+
+
+
+.downloadContent {
+  padding: 30px 40px;
+}
+
+.downloadContent h2 {
+  color: white;
+  font-size: 36px;
+  font-weight: 700;
+  margin-bottom: 15px;
+}
+
+.downloadContent p {
+  color: white;
+  font-size: 16px;
+  line-height: 1.6;
+  max-width: 500px;
+  margin-bottom: 20px;
+}
+
+
+.downloadButtons {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.downloadButtons a {
+  display: block;
+  height: 50px;
+  transition: 0.3s;
+}
+
+.downloadButtons a:hover {
+  transform: translateY(-3px);
+}
+
+.downloadButtons img {
+  height: 100%;
+  width: auto;
+  object-fit: contain;
+  display: block;
+}
+
+
+
+.downloadImageBox {
+  width: 100%;
+  display: flex;
+  background-color: #ae6808;
+  justify-content: center;
+  align-items: center;
+}
+
+.downloadImage {
+  width: 90%;
+  max-width: 520px;
+  height: 300px;
+  object-fit: contain;
+  display: block;
+  border-radius: 15px;
+}
+
+
+
+@media (max-width: 768px) {
+
+  .download {
+    padding: 30px 20px;
+  }
+
+  .downloadContainer {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+
+  .downloadContent {
+    padding: 20px 10px;
+  }
+
+  .downloadContent h2 {
+    font-size: 30px;
+  }
+
+  .downloadButtons {
+    justify-content: center;
+  }
+
+  .downloadImage {
+    width: 80%;
+    height: 250px;
+  }
+
+}
+
+
+@media (max-width: 480px) {
+
+  .downloadContent h2 {
+    font-size: 25px;
+  }
+
+  .downloadContent p {
+    font-size: 14px;
+  }
+
+  .downloadButtons a {
+    height: 40px;
+  }
+
+  .downloadButtons {
+    gap: 10px;
+  }
+
+  .downloadImage {
+    width: 100%;
+    height: 220px;
+  }
+
+}

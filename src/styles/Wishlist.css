@@ -1,0 +1,347 @@
+.wlPage {
+  width: 100%;
+  min-height: 70vh;
+  padding: 50px 3% 80px;
+  background: #faf7ef;
+}
+
+.wlInner {
+  max-width: 1800px;
+  margin: 0 auto;
+}
+
+
+.wlTitle {
+  position: relative;
+  display: inline-block;
+  font-size: 40px;
+  font-weight: 700;
+  color: #111;
+  padding-bottom: 10px;
+  margin-bottom: 50px;
+}
+
+.wlTitle::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 72px;
+  height: 3px;
+  border-radius: 3px;
+  background: #b8860b;
+}
+
+/* ---------- GRID ---------- */
+.wlGrid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  justify-content: start;
+  gap: 28px;
+  padding: 0 16px;
+}
+
+
+.wlCard {
+  background: #fff6e0;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.07);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.wlCard:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.12);
+}
+
+.wlImgWrap {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 5 / 4;
+  background: #f1e8d2;
+  overflow: hidden;
+}
+
+.wlImgWrap a {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.wlImgWrap img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.5s ease;
+}
+
+.wlCard:hover .wlImgWrap img {
+  transform: scale(1.05);
+}
+
+
+.wlHeart {
+  position: absolute;
+  top: 14px;
+  right: 14px;
+  width: 38px;
+  height: 38px;
+  border: none;
+  border-radius: 50%;
+  background: #fff;
+  color: #c99a20;
+  font-size: 17px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  box-shadow: 0 1px 6px rgba(0, 0, 0, 0.18);
+  transition: transform 0.25s ease, color 0.25s ease;
+}
+
+.wlHeart:hover {
+  transform: scale(1.12);
+  color: #e53935;
+}
+
+
+.wlBody {
+  padding: 16px 16px 18px;
+}
+
+.wlRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.wlName {
+  font-size: 18px;
+  font-weight: 600;
+  color: #111;
+  text-decoration: none;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.wlName:hover {
+  color: #8b6b14;
+}
+
+.wlStock {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  flex-shrink: 0;
+  padding: 3px 10px;
+  border: 1px solid #e53935;
+  border-radius: 20px;
+  background: #fff0f0;
+  color: #e53935;
+  font-size: 13px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.wlDot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #f06a72;
+}
+
+.wlPriceRow {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+  margin-top: 12px;
+}
+
+.wlPrice {
+  font-size: 20px;
+  font-weight: 700;
+  color: #111;
+}
+
+.wlOld {
+  font-size: 13px;
+  color: #d4a017;
+  text-decoration: line-through;
+}
+
+.wlMeta {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 8px;
+  font-size: 14px;
+}
+
+.wlStars {
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+  color: #d4a017;
+  font-size: 13px;
+}
+
+.wlStars span {
+  margin-left: 4px;
+}
+
+.wlDivider {
+  width: 1px;
+  height: 16px;
+  background: #bbb;
+}
+
+.wlOff {
+  color: #222;
+}
+
+.wlMove {
+  margin-top: 14px;
+  font-size: 14px;
+  color: #777;
+}
+
+.wlAddBtn {
+  width: 100%;
+  height: 46px;
+  margin-top: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  border: none;
+  border-radius: 30px;
+  background: linear-gradient(to right, #c99a20, #a9680a);
+  color: #fff;
+  font-size: 16px;
+  font-weight: 500;
+  letter-spacing: 0.3px;
+  cursor: pointer;
+  transition: transform 0.25s ease, opacity 0.25s ease;
+}
+
+.wlAddBtn:not(:disabled):hover {
+  transform: translateY(-2px);
+}
+
+.wlAddBtn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+
+.wlEmpty {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 10px;
+  padding: 70px 20px;
+}
+
+.wlEmpty i {
+  font-size: 52px;
+  color: #d4d4d4;
+  line-height: 1;
+}
+
+.wlEmpty h3 {
+  margin-top: 8px;
+  font-size: 24px;
+  color: #222;
+}
+
+.wlEmpty p {
+  font-size: 16px;
+  color: #888;
+}
+
+.wlShopBtn {
+  margin-top: 14px;
+  padding: 12px 34px;
+  border-radius: 30px;
+  background: linear-gradient(to right, #c99a20, #a9680a);
+  color: #fff;
+  font-weight: 600;
+  text-decoration: none;
+  transition: transform 0.25s ease;
+}
+
+.wlShopBtn:hover {
+  transform: translateY(-2px);
+}
+
+
+.wlToast {
+  position: fixed;
+  left: 50%;
+  bottom: 30px;
+  transform: translate(-50%, 20px);
+  padding: 12px 26px;
+  border-radius: 30px;
+  background: #111;
+  color: #fff;
+  font-size: 14px;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.3s ease, transform 0.3s ease;
+  z-index: 2000;
+}
+
+.wlToast.show {
+  opacity: 1;
+  transform: translate(-50%, 0);
+}
+
+
+@media (max-width: 768px) {
+  .wlPage {
+    padding: 32px 4% 60px;
+  }
+
+  .wlTitle {
+    font-size: 30px;
+    margin-bottom: 30px;
+  }
+
+  .wlGrid {
+    grid-template-columns: repeat(3, 1fr);
+    padding: 0;
+    gap: 18px;
+  }
+}
+
+@media (max-width: 480px) {
+  .wlTitle {
+    font-size: 26px;
+  }
+
+  .wlName {
+    font-size: 16px;
+  }
+
+  .wlStock {
+    font-size: 11px;
+    padding: 2px 8px;
+  }
+  .wlGrid{
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .wlPrice {
+    font-size: 18px;
+  }
+
+  .wlAddBtn {
+    height: 44px;
+    font-size: 14px;
+  }
+}

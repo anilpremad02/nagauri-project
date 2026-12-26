@@ -1,0 +1,313 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.Page {
+  width: 100%;
+  min-height: 100vh;
+  min-height: 100dvh;
+  padding: 24px 16px;
+  background-color: #000;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.login {
+  width: 100%;
+  max-width: 400px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.login img {
+  width: clamp(90px, 26vw, 120px);
+  height: auto;
+  object-fit: contain;
+  margin-bottom: 20px;
+}
+
+.loginValue {
+  width: 100%;
+  background-color: #1a1a1a;
+  color: #fff;
+  overflow: hidden;
+  border-radius: 12px;
+}
+
+.line {
+  width: 100%;
+  height: 4px;
+  background: linear-gradient(to right, #d4a017, #e0a309);
+}
+
+.form {
+  width: 100%;
+  padding: 28px 30px 30px;
+}
+
+.form form {
+  width: 100%;
+}
+
+.form h2 {
+  font-size: 20px;
+  font-weight: 400;
+  margin-bottom: 10px;
+  color: #fff;
+}
+
+.description {
+  font-size: 13px;
+  font-weight: 300;
+  line-height: 1.5;
+  margin-bottom: 22px;
+  color: #fff;
+}
+
+
+.formError {
+  margin-bottom: 16px;
+  padding: 10px 12px;
+  border: 1px solid #e53935;
+  border-radius: 6px;
+  background: rgba(229, 57, 53, 0.12);
+  color: #ff7b78;
+  font-size: 13px;
+}
+
+
+.input,
+.password {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.input {
+  margin-bottom: 16px;
+}
+
+.input label,
+.password label {
+  font-size: 13px;
+  font-weight: 400;
+  letter-spacing: 0.3px;
+  color: #fff;
+}
+
+.input input,
+.password input {
+  width: 100%;
+  height: 42px;
+  padding: 0 12px;
+  border: 1px solid transparent;
+  outline: none;
+  border-radius: 6px;
+  background-color: #2b2b2b;
+  color: #fff;
+  font-size: 14px;
+  transition: border-color 0.25s ease;
+}
+
+.password input {
+  padding-right: 44px;
+}
+
+.input input::placeholder,
+.password input::placeholder {
+  color: #999;
+}
+
+.input input:focus,
+.password input:focus {
+  border-color: #d4a017;
+}
+
+
+.input input.invalid,
+.password input.invalid {
+  border-color: #e53935;
+}
+
+.error {
+  font-size: 12px;
+  line-height: 1.3;
+  color: #ff7b78;
+}
+
+.relative {
+  position: relative;
+  width: 100%;
+}
+
+.relative button {
+  position: absolute;
+  right: 6px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 36px;
+  height: 36px;
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  color: #fff;
+  font-size: 16px;
+}
+
+
+.input span,
+.password span {
+  display: block;
+  color: #e53935;
+  font-size: 12px;
+  margin-top: 5px;
+}
+
+.api-error {
+  color: #e53935;
+  font-size: 13px;
+  margin: 10px 0;
+}
+
+.SignIn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.forget {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 12px;
+}
+
+.forget a {
+  font-size: 12px;
+  color: #fff;
+  text-decoration: none;
+}
+
+.forget a:hover {
+  color: #f0b100;
+}
+
+.SignIn {
+  width: 100%;
+  height: 46px;
+  margin-top: 16px;
+  border: none;
+  border-radius: 6px;
+  background: linear-gradient(to right, #d4a017, #b96a05);
+  color: #fff;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.SignIn:hover:not(:disabled) {
+  background: linear-gradient(to right, #d4a017, #b96a05, #e0a309);
+}
+
+.SignIn:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+}
+
+.createAccount {
+  text-align: center;
+  margin-top: 20px;
+  font-size: 12px;
+  color: #fff;
+}
+
+.createAccount a {
+  display: inline-flex;
+  align-items: center;
+  text-decoration: none;
+  color: #f0b100;
+  margin-left: 4px;
+  font-weight: 400;
+}
+
+.createAccount a:hover {
+  text-decoration: underline;
+}
+
+
+
+
+@media (min-width: 1200px) {
+  .login {
+    max-width: 420px;
+  }
+}
+
+
+@media (max-width: 480px) {
+  .Page {
+    padding: 18px 14px;
+    justify-content: flex-start;
+    padding-top: 6vh;
+  }
+
+  .login {
+    max-width: 100%;
+  }
+
+  .login img {
+    margin-bottom: 14px;
+  }
+
+  .form {
+    padding: 22px 18px 24px;
+  }
+
+  .form h2 {
+    font-size: 20px;
+  }
+
+  .description {
+    margin-bottom: 18px;
+  }
+
+  
+  .input input,
+  .password input {
+    height: 46px;
+    font-size: 16px;
+  }
+
+  .SignIn {
+    height: 48px;
+  }
+
+  .forget a,
+  .createAccount {
+    font-size: 13px;
+  }
+}
+
+
+@media (max-width: 360px) {
+  .form {
+    padding: 18px 14px 20px;
+  }
+
+  .input label,
+  .password label {
+    font-size: 12px;
+  }
+}
+
+
+@media (max-height: 560px) {
+  .Page {
+    justify-content: flex-start;
+  }
+}
