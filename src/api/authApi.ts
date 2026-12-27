@@ -21,6 +21,11 @@ export interface VerifyOtpResponse {
   };
 }
 
+export interface ResendOtpResponse {
+  success: boolean;
+  message: string;
+}
+
 export const registerUser = async (
   payload: SignupPayload
 ): Promise<RegisterResponse> => {
@@ -43,8 +48,16 @@ export const verifyRegistrationOtp = async (
   return response.data;
 };
 
+export const resendRegistrationOtp = async (
+  email: string
+): Promise<ResendOtpResponse> => {
+  const response = await api.post<ResendOtpResponse>(
+    "/users/resend-registration-otp",
+    { email }
+  );
 
-
+  return response.data;
+};
 
 export const loginUser = async (
   payload: LoginPayload

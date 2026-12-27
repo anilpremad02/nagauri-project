@@ -1,9 +1,12 @@
 
-import { useState, useRef } from "react";
+import { useState, useRef, useEffect } from "react";
 import { useLocation, useNavigate } from "react-router-dom";
 import LogoImage from "../assets/images/loginpagelogo.png";
 import "../styles/OtpVerify.css";
-import { verifyRegistrationOtp }  from "../api/authApi";
+import {
+  verifyRegistrationOtp,
+  resendRegistrationOtp,
+} from "../api/authApi";
 
 export default function OtpVerify() {
   const location = useLocation();
@@ -14,9 +17,22 @@ export default function OtpVerify() {
   const [otp, setOtp] = useState(["", "", "", ""]);
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState("");
+  const [timer, setTimer] = useState(15);
+  const [resendLoading, setResendLoading] = useState(false);
+  const [successMessage, setSuccessMessage] = useState("");
 
   const inputRefs = useRef<(HTMLInputElement | null)[]>([]);
   const submitted = useRef(false);
+
+  useEffect(() => {
+    if (timer <= 0) return;
+
+    const interval = setInterval(() => {
+      setTimer((prev) => Math.max(prev - 1, 0));
+    }, 1000);
+
+    return () => clearInterval(interval);
+  }, [timer]);
 
   const verifyOtp = async (value: string) => {
     if (submitted.current || value.length !== 4) return;
@@ -24,6 +40,7 @@ export default function OtpVerify() {
     submitted.current = true;
     setLoading(true);
     setError("");
+    setSuccessMessage("");
 
     try {
       const response = await verifyRegistrationOtp({
@@ -34,7 +51,7 @@ export default function OtpVerify() {
       if (response.success) {
         navigate("/login");
       } else {
-        setError("Invalid OTP. Please try again.");
+        setError(response.message || "Invalid OTP. Please try again.");
         submitted.current = false;
         setOtp(["", "", "", ""]);
         inputRefs.current[0]?.focus();
@@ -49,6 +66,35 @@ export default function OtpVerify() {
     }
   };
 
+  const handleResendOtp = async () => {
+    if (timer > 0 || resendLoading || loading) return;
+
+    setResendLoading(true);
+    setError("");
+    setSuccessMessage("");
+
+    try {
+      const response = await resendRegistrationOtp(email);
+
+      if (response.success) {
+        setOtp(["", "", "", ""]);
+        setTimer(15);
+        submitted.current = false;
+        setSuccessMessage("A new OTP has been sent to your email.");
+        inputRefs.current[0]?.focus();
+      } else {
+        setError(response.message || "Unable to resend OTP.");
+      }
+    } catch (error: any) {
+      setError(
+        error.response?.data?.message ||
+          "Failed to resend OTP. Please try again."
+      );
+    } finally {
+      setResendLoading(false);
+    }
+  };
+
   const handleChange = (index: number, value: string) => {
     const digit = value.replace(/\D/g, "").slice(-1);
 
@@ -57,6 +103,7 @@ export default function OtpVerify() {
 
     setOtp(updatedOtp);
     setError("");
+    setSuccessMessage("");
 
     if (digit && index < 3) {
       inputRefs.current[index + 1]?.focus();
@@ -69,9 +116,7 @@ export default function OtpVerify() {
     }
   };
 
-  const handlePaste = (
-    e: React.ClipboardEvent<HTMLInputElement>
-  ) => {
+  const handlePaste = (e: React.ClipboardEvent<HTMLInputElement>) => {
     e.preventDefault();
 
     const pastedOtp = e.clipboardData
@@ -143,7 +188,7 @@ export default function OtpVerify() {
                     className="otp-n"
                     maxLength={1}
                     value={digit}
-                    disabled={loading}
+                    disabled={loading || resendLoading}
                     onChange={(e) =>
                       handleChange(index, e.target.value)
                     }
@@ -159,23 +204,44 @@ export default function OtpVerify() {
                 <p className="otp-error">{error}</p>
               )}
 
+              {successMessage && (
+                <p className="otp-success">{successMessage}</p>
+              )}
+
               <div className="buttons">
                 <button
                   type="submit"
                   className="verify"
-                  disabled={loading || otp.join("").length !== 4}
+                  disabled={
+                    loading ||
+                    resendLoading ||
+                    otp.join("").length !== 4
+                  }
                 >
                   {loading ? "VERIFYING..." : "VERIFY & PROCEED"}
                 </button>
 
                 <div className="code">
-                  <p>
-                    <a
-                      href="#"
-                      onClick={(e) => e.preventDefault()}
-                    >
-                      RESEND CODE
-                    </a>
+                  <p className="resendTimer">
+                    {timer > 0 ? (
+                      <span>
+                        Resend code in{" "}
+                        <strong>
+                          00:{String(timer).padStart(2, "0")}
+                        </strong>
+                      </span>
+                    ) : (
+                      <button
+                        type="button"
+                        className="resendBtn"
+                        onClick={handleResendOtp}
+                        disabled={resendLoading || loading}
+                      >
+                        {resendLoading
+                          ? "SENDING..."
+                          : "RESEND CODE"}
+                      </button>
+                    )}
                   </p>
 
                   <p className="register">
