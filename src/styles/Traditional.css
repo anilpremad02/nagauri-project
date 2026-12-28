@@ -1,7 +1,7 @@
 
 .traditional {
   width: 100%;
-  padding: 30px 40px 40px;
+background-color: #000;
   background: #faf7ef;
   box-sizing: border-box;
 }
@@ -16,14 +16,17 @@
 }
 
 .traditionImage {
-  width: 100%;
+  max-width: 1200px;
   height: 100%;
-  object-fit:contain;
-  object-position: center right;
+  margin: auto;
+  object-fit: cover;
+  object-position: center left ;
   display: block;
 }
 
 .tradOverlay {
+  max-width: 1200px;
+  margin: auto;
   position: absolute;
   inset: 0;
   display: flex;

@@ -32,10 +32,12 @@ export interface AuthMessageResponse {
   message: string;
 }
 export interface VerifyResetOptResponse extends AuthMessageResponse{
+
   data?: {
     resetToken?: string;
   };
 }
+
 
 export interface ChangePasswordPayload {
   resetToken: string;
@@ -102,6 +104,16 @@ export const forgotPassword = async (
      { email }
   );
 
+  return response.data;
+};
+
+export const verifyResetOtp = async(
+  payload: VerifyOtpPayload
+): Promise<VerifyResetOptResponse> => {
+  const response = await api.post<VerifyResetOptResponse>(
+  "/users/verify-otp",
+  payload
+  );
   return response.data;
 };
 

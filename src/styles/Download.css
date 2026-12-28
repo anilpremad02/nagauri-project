@@ -1,24 +1,27 @@
 
 .download {
   width: 100%;
+
   background: linear-gradient(
     to right,
     #ae6808,
     #dba714
   );
 
-  padding: 30px 50px;
+  padding: 30px 50px ;
+  align-items: center;
 }
 
 .downloadContainer {
   width: 100%;
+  max-width: 1200px;
+  margin: auto ;
+
   min-height: 330px;
-
-  display: grid;
-  grid-template-columns: 1fr 1fr;
+  display: flex;
   align-items: center;
-
-  gap: 30px;
+  justify-content: center;
+  gap: 20px;
 }
 
 
@@ -69,7 +72,7 @@
 
 
 .downloadImageBox {
-  width: 100%;
+  width: 90%;
   display: flex;
   background-color: #ae6808;
   justify-content: center;
@@ -85,7 +88,15 @@
   border-radius: 15px;
 }
 
-
+@media (max-width: 1024px){
+  .download{
+    padding: 40px 30px;
+  }
+  .downloadContainer{
+    text-align: center;
+    align-items: center;
+  }
+}
 
 @media (max-width: 768px) {
 
@@ -94,7 +105,7 @@
   }
 
   .downloadContainer {
-    grid-template-columns: 1fr;
+    flex-direction: column;
     text-align: center;
   }
 

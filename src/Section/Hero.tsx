@@ -82,7 +82,7 @@ function Hero() {
         spaceBetween={0}
         slidesPerView={1}
         loop={true}
-        navigation={true}
+        navigation={false}
         pagination={{ clickable: true }}
         autoplay={{
           delay: 3500,

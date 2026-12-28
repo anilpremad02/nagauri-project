@@ -1,12 +1,10 @@
-* {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
-}
+
 
 .category {
   width: 100%;
-  padding: 65px 40px;
+  max-width: 1200px;
+  padding: 65px 40px ;
+  margin: auto;
   background-color: #faf7ef;
   overflow: hidden;
   cursor: pointer;
@@ -134,6 +132,7 @@
 
 
 @media (max-width: 1024px) {
+  
   .categoryWrapper {
     --visible: 3;
   }
