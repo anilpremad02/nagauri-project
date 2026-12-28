@@ -21,7 +21,9 @@ ul {
 }
 
 .footer-container {
-  max-width: 1400px;
+  width: 100%;
+  max-width: 1200px;
+  padding: 40px;
   margin: auto;
   display: grid;
   grid-template-columns: 1fr 1fr 1fr;

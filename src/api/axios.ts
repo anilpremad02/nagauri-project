@@ -1,8 +1,12 @@
 
 import axios from "axios";
 
+
+const  isAPP_V1 = import.meta.env.VITE_APP_VERSION === "v1"
+
+
 const api = axios.create({
-  baseURL: "http://147.93.20.138:8808/api/v1",
+baseURL: isAPP_V1 ? import.meta.env.VITE_V1_API_BASE_URL : import.meta.env.VITE_V1_API_BASE_URL,
   headers: {
     "Content-Type": "application/json",
   },

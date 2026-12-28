@@ -1,7 +1,10 @@
 
 .premium {
   width: 100%;
-  padding: 30px 40px;
+  max-width: 1200px;
+  align-items: center;
+  padding: 40px 30px;
+  margin: auto;
   background: #faf7ef;
   box-sizing: border-box;
 }
@@ -107,9 +110,9 @@
   transform: translateY(-2px);
 }
 
-/* Laptop */
 
-@media (max-width: 1200px) {
+
+@media (max-width: 768px) {
   .premium {
     padding: 28px 30px;
   }
@@ -123,7 +126,7 @@
   }
 }
 
-/* Tablet */
+
 
 @media (max-width: 900px) {
   .premium {
@@ -156,7 +159,7 @@
   }
 }
 
-/* Mobile */
+
 
 @media (max-width: 600px) {
   .premium {

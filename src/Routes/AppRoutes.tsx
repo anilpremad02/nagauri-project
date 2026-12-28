@@ -23,6 +23,8 @@ import Profile from "../page/Profile";
 
 import PublicRoute from "./PublicRoute";
 import ProtectedRoute from "./ProtectedRoute";
+import ResetPassWord from "../page/ResetPassword";
+
 
 export default function AppRoutes() {
   return (
@@ -35,11 +37,15 @@ export default function AppRoutes() {
       <Route path="/create-account" element={<CreateAccount />} />
       <Route path="/otp-verify" element={<OtpVerify />} />
       <Route path="/forgot-password" element={<ForgotPassword />} />
-      <Route path="/otp" element={<OtpPage />} />
+      <Route path="/forgot-otp" element={<OtpPage />} />
+      <Route path="/reset-password" element={<ResetPassWord />} />
 
       <Route element={<Layout />}>
 
-        <Route path="/" element={<Home />} />
+       
+        {/* <Route path="/" element={<Deshbord/>}/> */}
+         <Route path="/" element={<Home />} /> 
+
         <Route path="/categories" element={<AllCategories />} />
         <Route path="/men" element={<MenSection />} />
         <Route path="/women" element={<WomenSection />} />
@@ -49,6 +55,7 @@ export default function AppRoutes() {
         <Route path="/productPage" element={<ProductPage />} />
 
         <Route element={<ProtectedRoute />}>
+         <Route path="/" element={<Home />} /> 
           <Route path="/notification" element={<Notification />} />
           <Route path="/wishlist" element={<Wishlist />} />
           <Route path="/cart" element={<Cart />} />
