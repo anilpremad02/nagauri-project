@@ -1,7 +1,7 @@
 
 import { useState } from "react";
 import { useFormik } from "formik";
-import { useNavigate } from "react-router-dom";
+import { Link, useNavigate } from "react-router-dom";
 import loginpagelogo from "../assets/images/loginpagelogo.png";
 import "../styles/LoginPage.css";
 import { loginSchema } from "../schemas/loginSchema";
@@ -35,7 +35,7 @@ function LoginPage() {
             response.data.user
           );
 
-          navigate("/dashboard");
+          navigate("/");
         } else {
           setApiError(response.message);
         }
@@ -140,9 +140,7 @@ function LoginPage() {
               </div>
 
               <div className="forget">
-                <a href="/resetpassword">
-                  Forgot Password
-                </a>
+                <Link to="/forgot-password">Forgot Password</Link>
               </div>
 
               {apiError && (

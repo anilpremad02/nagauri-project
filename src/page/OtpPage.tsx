@@ -1,3 +1,5 @@
+
+import { Link } from "react-router-dom";
 import LogoImage from "./../assets/images/loginpagelogo.png";
 
 
@@ -6,6 +8,7 @@ import "./../styles/OtpPage.css";
 
 
 function OtpPage() {
+    
   return (
      <div className="Page">
         <div className="otp">
@@ -25,7 +28,10 @@ function OtpPage() {
                     </div>
                     
                     <div className="buttons">
-                    <button type="submit" className="verify">VERIFY & PROCEED</button>
+                    <button type="submit" className="verify">
+                      <Link to="/reset-password">
+                      VERIFY & PROCEED</Link>  
+                    </button>
                     <div className="code">
                         <p><a href="">RESEND CODE</a></p>
                     </div>

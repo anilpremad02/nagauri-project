@@ -4,6 +4,7 @@ import LogoImage from "./../assets/images/loginpagelogo.png";
 import "./../styles/ForgotPassword.css";
 
 function ForgotPassword() {
+    
   return (
     <div className="Page">
         <div className="forgot">

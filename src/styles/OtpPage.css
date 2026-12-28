@@ -8,14 +8,14 @@
     min-height: 100vh;
     background-color:#000;
     display: flex;
-    flex-direction:column;
     align-items: center;
     justify-content: center;
+    padding: 30px 15px;
     font-family: Arial, Helvetica, sans-serif;
 }
 .otp{
     width: 100%;
-    max-width: 380px;
+    max-width: 420px;
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -24,7 +24,7 @@
     width: 110px;
     height: auto;
     object-fit: contain;
-    margin-bottom: 20px;
+    margin-bottom: 25px;
 }
 .otpValue{
     width: 100%;
@@ -32,6 +32,7 @@
     color: #fff;
     overflow: hidden;
     border-radius: 12px;
+    border: 1px solid #333;
 
 }
 .line{
@@ -40,70 +41,83 @@
     background: linear-gradient(to right, #d4a017 , #e0a309);
 }
 
-.form{
+.form1{
 
     width: 100%;
     padding: 25px 28px;
     
 }
 .form1 form{
-    margin-top: 20px;
     display: flex;
     flex-direction: column;
     align-items: center;
     width: 100%;
+    gap: 14px;
 }
 .form h2{
-    font-size: 18px;
-    font-weight: 400;
-    margin-bottom: 15px;
+    font-size: 23px;
+    font-weight: 600;
+    margin: 10px 0;
     color: #fff;
+    text-align: center;
 }
 .description{
-    font-size: 13px;
+    font-size: 14px;
     font-weight: 300;
-    margin-bottom: 15px;
-    color: #fff;
+    text-align: center;
+    color: #ccc;
 }
 .otpnum{
-    display: grid;
-    grid-template-columns: repeat(4, 1fr);
-    gap: 10px;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    gap: 14px;
+    margin: 10px 0;
 }
 .otpnum input{
-     width: 40px;
-    height: 40px;
+     width: 52px;
+    height: 55px;
     text-align: center;
-    border: none;
+    border: 1px solid #444;
     outline: none;
-    margin-bottom: 20px;
+    border-radius: 8px;
     background-color: #2b2b2b;
     color: #fff;
-    
+    font-size: 22px;
+    font-weight: 600;
+    transition: 0.3s ease;    
 }
 .otpnum input::placeholder{
     color: #999;
 }
 .verify{
-    width: 320px;
-    height: 42px;
-    margin-top: 14px;
+    width: 100%;
+    max-width: 320px;
+    min-height: 48px;
+    margin-top: 10px;
     border: none;
-    border-radius: 6px;
+    border-radius: 7px;
     background: linear-gradient(to right, #d4a017, #b96a05);
     color: #fff;
-    font-size: 14px;
-    font-weight: 600;
+    font-size: 15px;
+    font-weight: 700;
     cursor: pointer;
-    transition: 0.3s;
+    transition: 0.3s ease;
 }
 .verify:hover{
     background: linear-gradient(to right, #d4a017, #b96a05, #e0a309);
+    transform: translateY(-2px);
 }
 .code{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
     text-align: center;
     margin-top: 18px;
-    font-size: 15px;
+    margin-bottom: 10px;
+    font-size: 14px;
     color: #fff;
 }
 .code a{

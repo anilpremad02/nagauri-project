@@ -23,6 +23,7 @@ import Profile from "../page/Profile";
 
 import PublicRoute from "./PublicRoute";
 import ProtectedRoute from "./ProtectedRoute";
+import ResetPassWord from "../page/ResetPassword";
 
 export default function AppRoutes() {
   return (
@@ -36,6 +37,7 @@ export default function AppRoutes() {
       <Route path="/otp-verify" element={<OtpVerify />} />
       <Route path="/forgot-password" element={<ForgotPassword />} />
       <Route path="/otp" element={<OtpPage />} />
+      <Route path="/reset-password" element={<ResetPassWord />} />
 
       <Route element={<Layout />}>
 

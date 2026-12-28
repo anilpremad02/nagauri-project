@@ -8,6 +8,7 @@ import type {
   RegisterResponse,
 } from "../types/auth.type";
 
+
 export interface VerifyOtpPayload {
   email: string;
   otp: string;
@@ -24,6 +25,23 @@ export interface VerifyOtpResponse {
 export interface ResendOtpResponse {
   success: boolean;
   message: string;
+}
+
+export interface AuthMessageResponse {
+  success: boolean;
+  message: string;
+}
+export interface VerifyResetOptResponse extends AuthMessageResponse{
+  data?: {
+    resetToken?: string;
+  };
+}
+
+export interface ChangePasswordPayload {
+  resetToken: string;
+  newPassword: string;
+  confirmPassword: string;
+  
 }
 
 export const registerUser = async (
@@ -72,5 +90,27 @@ export const loginUser = async (
     loginData
   );
 
+  return response.data;
+};
+
+export const forgotPassword = async (
+  email:string
+  
+): Promise<AuthMessageResponse> => {
+  const response = await api.post<AuthMessageResponse>(
+    "/users/forgot-password",
+     { email }
+  );
+
+  return response.data;
+};
+
+export const changePassword = async(
+  payload: ChangePasswordPayload
+): Promise<AuthMessageResponse> => {
+  const response = await api.post<AuthMessageResponse>(
+    "/users/change-password",
+    payload
+  );
   return response.data;
 };
